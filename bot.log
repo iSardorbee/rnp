@@ -1,0 +1,273 @@
+2025-07-20 03:17:12,392 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 03:17:13,049 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 03:17:13,052 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 03:17:13,052 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 03:17:13,052 - __main__ - INFO - Bot tayyor!
+2025-07-20 03:17:13,052 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 03:17:13,538 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 03:17:13,688 - aiogram.event - INFO - Update id=991670412 is handled. Duration 18 ms by bot id=7269003774
+2025-07-20 03:17:13,689 - aiogram.event - INFO - Update id=991670413 is handled. Duration 0 ms by bot id=7269003774
+2025-07-20 03:17:13,692 - aiogram.event - INFO - Update id=991670414 is handled. Duration 2 ms by bot id=7269003774
+2025-07-20 03:17:13,692 - aiogram.event - INFO - Update id=991670415 is handled. Duration 0 ms by bot id=7269003774
+2025-07-20 03:17:13,693 - aiogram.event - INFO - Update id=991670416 is handled. Duration 0 ms by bot id=7269003774
+2025-07-20 12:19:32,367 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:19:33,080 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:19:33,083 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:19:33,083 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:19:33,083 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:19:33,083 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:19:33,569 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:19:41,282 - aiogram.event - INFO - Update id=991670419 is handled. Duration 641 ms by bot id=7269003774
+2025-07-20 12:19:44,458 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:19:44,793 - __main__ - ERROR - JSON saqlashda xato data\cache_data.json: [WinError 183] Cannot create a file when that file already exists: 'data\\cache_data.json' -> 'data\\cache_data.backup_1752995984.json'
+2025-07-20 12:19:44,793 - __main__ - INFO - 9 ta do'kon topildi
+2025-07-20 12:19:47,798 - aiogram.event - INFO - Update id=991670420 is handled. Duration 4288 ms by bot id=7269003774
+2025-07-20 12:20:04,979 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:20:08,635 - aiogram.event - INFO - Update id=991670421 is handled. Duration 4665 ms by bot id=7269003774
+2025-07-20 12:27:10,337 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:27:11,051 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:27:11,053 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:27:11,053 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:27:11,053 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:27:11,053 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:27:11,053 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:27:11,053 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:27:11,531 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:27:12,245 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:27:12,481 - __main__ - INFO - 9 ta do'kon topildi
+2025-07-20 12:27:56,583 - aiogram.event - INFO - Update id=991670422 is handled. Duration 196 ms by bot id=7269003774
+2025-07-20 12:28:14,894 - aiogram.event - INFO - Update id=991670423 is handled. Duration 197 ms by bot id=7269003774
+2025-07-20 12:28:49,536 - aiogram.event - INFO - Update id=991670424 is handled. Duration 198 ms by bot id=7269003774
+2025-07-20 12:29:41,996 - aiogram.event - INFO - Update id=991670425 is handled. Duration 454 ms by bot id=7269003774
+2025-07-20 12:29:45,728 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:29:49,408 - aiogram.event - INFO - Update id=991670426 is handled. Duration 4680 ms by bot id=7269003774
+2025-07-20 12:29:59,149 - aiogram.event - INFO - Update id=991670427 is handled. Duration 327 ms by bot id=7269003774
+2025-07-20 12:31:43,627 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:31:49,387 - aiogram.event - INFO - Update id=991670428 is handled. Duration 6722 ms by bot id=7269003774
+2025-07-20 12:32:15,392 - aiogram.event - INFO - Update id=991670429 is handled. Duration 175 ms by bot id=7269003774
+2025-07-20 12:32:35,180 - aiogram.event - INFO - Update id=991670430 is handled. Duration 149 ms by bot id=7269003774
+2025-07-20 12:35:38,662 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:35:39,298 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:35:39,300 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:35:39,300 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:35:39,300 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:35:39,300 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:35:39,300 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:35:39,301 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:35:39,745 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:35:49,639 - aiogram.event - INFO - Update id=991670431 is handled. Duration 237 ms by bot id=7269003774
+2025-07-20 12:35:52,967 - aiogram.event - INFO - Update id=991670432 is handled. Duration 1205 ms by bot id=7269003774
+2025-07-20 12:35:55,686 - aiogram.event - INFO - Update id=991670433 is handled. Duration 324 ms by bot id=7269003774
+2025-07-20 12:35:57,965 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:36:02,634 - aiogram.event - INFO - Update id=991670434 is handled. Duration 5688 ms by bot id=7269003774
+2025-07-20 12:37:14,255 - aiogram.event - INFO - Update id=991670435 is handled. Duration 268 ms by bot id=7269003774
+2025-07-20 12:38:53,739 - aiogram.event - INFO - Update id=991670436 is handled. Duration 172 ms by bot id=7269003774
+2025-07-20 12:41:07,565 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:41:08,260 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:41:08,262 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:41:08,262 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:41:08,262 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:41:08,262 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:41:08,262 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:41:08,262 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:41:08,682 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:41:14,090 - aiogram.event - INFO - Update id=991670437 is handled. Duration 307 ms by bot id=7269003774
+2025-07-20 12:41:18,073 - aiogram.event - INFO - Update id=991670438 is handled. Duration 849 ms by bot id=7269003774
+2025-07-20 12:41:20,798 - aiogram.event - INFO - Update id=991670439 is handled. Duration 950 ms by bot id=7269003774
+2025-07-20 12:42:02,825 - aiogram.event - INFO - Update id=991670440 is handled. Duration 305 ms by bot id=7269003774
+2025-07-20 12:42:06,660 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:42:10,882 - aiogram.event - INFO - Update id=991670441 is handled. Duration 5347 ms by bot id=7269003774
+2025-07-20 12:42:43,667 - aiogram.event - INFO - Update id=991670442 is handled. Duration 594 ms by bot id=7269003774
+2025-07-20 12:42:45,380 - aiogram.event - INFO - Update id=991670443 is handled. Duration 414 ms by bot id=7269003774
+2025-07-20 12:42:47,963 - aiogram.event - INFO - Update id=991670444 is handled. Duration 673 ms by bot id=7269003774
+2025-07-20 12:42:53,789 - aiogram.event - INFO - Update id=991670445 is handled. Duration 667 ms by bot id=7269003774
+2025-07-20 12:43:35,246 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:43:35,904 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:43:35,906 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:43:35,906 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:43:35,906 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:43:35,906 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:43:35,906 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:43:35,906 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:43:36,336 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:43:37,028 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:44:07,300 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:44:08,112 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:44:08,122 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:44:08,123 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:44:08,123 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:44:08,123 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:44:08,123 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:44:08,123 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:44:08,532 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:45:07,366 - aiogram.event - INFO - Update id=991670446 is handled. Duration 372 ms by bot id=7269003774
+2025-07-20 12:45:09,340 - aiogram.event - INFO - Update id=991670447 is handled. Duration 819 ms by bot id=7269003774
+2025-07-20 12:45:14,788 - aiogram.event - INFO - Update id=991670448 is handled. Duration 712 ms by bot id=7269003774
+2025-07-20 12:45:29,279 - aiogram.event - INFO - Update id=991670449 is handled. Duration 639 ms by bot id=7269003774
+2025-07-20 12:45:53,780 - aiogram.event - INFO - Update id=991670450 is handled. Duration 196 ms by bot id=7269003774
+2025-07-20 12:45:56,488 - aiogram.event - INFO - Update id=991670451 is handled. Duration 348 ms by bot id=7269003774
+2025-07-20 12:45:58,335 - aiogram.event - INFO - Update id=991670452 is handled. Duration 608 ms by bot id=7269003774
+2025-07-20 12:46:00,778 - aiogram.event - INFO - Update id=991670453 is handled. Duration 704 ms by bot id=7269003774
+2025-07-20 12:46:04,716 - aiogram.event - INFO - Update id=991670454 is handled. Duration 357 ms by bot id=7269003774
+2025-07-20 12:46:28,836 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:46:29,703 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:46:29,705 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:46:29,705 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:46:29,706 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:46:29,706 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:46:29,706 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:46:29,706 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:46:30,121 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:46:49,195 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:46:52,633 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-55,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,634 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-175,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,635 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-220,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,636 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-120,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,636 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-175,439, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,637 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-180,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,638 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-800,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 12:46:52,638 - __main__ - INFO - Oylik ma'lumotlar: 1609 qabul qilindi, 7 rad etildi, 0 qisman qaytarish, 17 sotuvchi
+2025-07-20 12:46:53,053 - aiogram.event - INFO - Update id=991670455 is handled. Duration 4868 ms by bot id=7269003774
+2025-07-20 12:46:55,717 - aiogram.event - INFO - Update id=991670456 is handled. Duration 685 ms by bot id=7269003774
+2025-07-20 12:47:03,672 - aiogram.event - INFO - Update id=991670457 is handled. Duration 438 ms by bot id=7269003774
+2025-07-20 12:47:05,645 - aiogram.event - INFO - Update id=991670458 is handled. Duration 973 ms by bot id=7269003774
+2025-07-20 12:47:10,723 - aiogram.event - INFO - Update id=991670459 is handled. Duration 329 ms by bot id=7269003774
+2025-07-20 12:47:13,429 - aiogram.event - INFO - Update id=991670460 is handled. Duration 653 ms by bot id=7269003774
+2025-07-20 12:47:15,220 - aiogram.event - INFO - Update id=991670461 is handled. Duration 634 ms by bot id=7269003774
+2025-07-20 12:47:17,106 - aiogram.event - INFO - Update id=991670462 is handled. Duration 688 ms by bot id=7269003774
+2025-07-20 12:47:36,589 - aiogram.event - INFO - Update id=991670463 is handled. Duration 182 ms by bot id=7269003774
+2025-07-20 12:50:47,610 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:50:48,346 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:50:48,348 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:50:48,348 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:50:48,348 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:50:48,348 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:50:48,348 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:50:48,348 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:50:48,792 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:51:03,839 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:51:04,517 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:51:04,530 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:51:04,530 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:51:04,531 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:51:04,531 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:51:04,531 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:51:04,531 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:51:04,940 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:51:05,568 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:52:41,385 - aiogram.event - INFO - Update id=991670464 is handled. Duration 340 ms by bot id=7269003774
+2025-07-20 12:52:45,422 - aiogram.event - INFO - Update id=991670465 is handled. Duration 338 ms by bot id=7269003774
+2025-07-20 12:52:49,534 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:53:14,882 - aiogram.event - INFO - Update id=991670466 is handled. Duration 26344 ms by bot id=7269003774
+2025-07-20 12:56:02,460 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 12:56:03,309 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 12:56:03,312 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:56:03,312 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 12:56:03,312 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 12:56:03,312 - __main__ - INFO - Bot tayyor!
+2025-07-20 12:56:03,312 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 12:56:03,312 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 12:56:03,889 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 12:56:05,767 - aiogram.event - INFO - Update id=991670467 is handled. Duration 339 ms by bot id=7269003774
+2025-07-20 12:56:07,559 - aiogram.event - INFO - Update id=991670468 is handled. Duration 707 ms by bot id=7269003774
+2025-07-20 12:58:46,979 - aiogram.event - INFO - Update id=991670469 is handled. Duration 679 ms by bot id=7269003774
+2025-07-20 12:58:56,176 - aiogram.event - INFO - Update id=991670470 is handled. Duration 315 ms by bot id=7269003774
+2025-07-20 12:59:03,688 - aiogram.event - INFO - Update id=991670471 is handled. Duration 179 ms by bot id=7269003774
+2025-07-20 12:59:10,044 - aiogram.event - INFO - Update id=991670472 is handled. Duration 0 ms by bot id=7269003774
+2025-07-20 13:03:33,297 - aiogram.event - INFO - Update id=991670473 is handled. Duration 170 ms by bot id=7269003774
+2025-07-20 13:06:28,694 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:06:32,154 - aiogram.event - INFO - Update id=991670474 is handled. Duration 4579 ms by bot id=7269003774
+2025-07-20 13:06:39,761 - aiogram.event - INFO - Update id=991670475 is handled. Duration 763 ms by bot id=7269003774
+2025-07-20 13:17:22,306 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 13:17:22,973 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:17:22,975 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:17:22,975 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:17:22,975 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 13:17:22,975 - __main__ - INFO - Bot tayyor!
+2025-07-20 13:17:22,975 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 13:17:22,976 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 13:17:23,618 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 13:17:23,926 - aiogram.event - INFO - Update id=991670477 is handled. Duration 164 ms by bot id=7269003774
+2025-07-20 13:17:27,376 - aiogram.event - INFO - Update id=991670478 is handled. Duration 184 ms by bot id=7269003774
+2025-07-20 13:18:26,292 - aiogram.event - INFO - Update id=991670479 is handled. Duration 182 ms by bot id=7269003774
+2025-07-20 13:20:30,558 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 13:20:31,153 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:20:31,164 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:20:31,164 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:20:31,164 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 13:20:31,164 - __main__ - INFO - Bot tayyor!
+2025-07-20 13:20:31,164 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 13:20:31,164 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 13:20:31,624 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 13:20:35,622 - aiogram.event - INFO - Update id=991670480 is handled. Duration 393 ms by bot id=7269003774
+2025-07-20 13:20:38,115 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:20:41,231 - aiogram.event - INFO - Update id=991670481 is handled. Duration 4021 ms by bot id=7269003774
+2025-07-20 13:20:43,783 - aiogram.event - INFO - Update id=991670482 is handled. Duration 372 ms by bot id=7269003774
+2025-07-20 13:20:46,995 - aiogram.event - INFO - Update id=991670483 is handled. Duration 1115 ms by bot id=7269003774
+2025-07-20 13:20:50,514 - aiogram.event - INFO - Update id=991670484 is handled. Duration 581 ms by bot id=7269003774
+2025-07-20 13:21:10,526 - aiogram.event - INFO - Update id=991670485 is handled. Duration 915 ms by bot id=7269003774
+2025-07-20 13:21:12,043 - aiogram.event - INFO - Update id=991670486 is handled. Duration 367 ms by bot id=7269003774
+2025-07-20 13:21:13,647 - aiogram.event - INFO - Update id=991670487 is handled. Duration 652 ms by bot id=7269003774
+2025-07-20 13:21:16,659 - aiogram.event - INFO - Update id=991670488 is handled. Duration 452 ms by bot id=7269003774
+2025-07-20 13:21:19,512 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:21:22,599 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-55,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,601 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-175,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,602 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-220,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,603 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-120,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,604 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-175,439, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,604 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-180,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,605 - __main__ - INFO - Tranzaksiya: ID=N/A, amount=-800,000, returned=0, type='возврат', is_return=True, is_full=False, is_partial=False
+2025-07-20 13:21:22,605 - __main__ - INFO - Oylik ma'lumotlar: 1615 qabul qilindi, 7 rad etildi, 0 qisman qaytarish, 17 sotuvchi
+2025-07-20 13:21:22,976 - aiogram.event - INFO - Update id=991670489 is handled. Duration 4404 ms by bot id=7269003774
+2025-07-20 13:21:32,317 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:22:48,854 - aiogram.event - INFO - Update id=991670490 is handled. Duration 415 ms by bot id=7269003774
+2025-07-20 13:22:50,484 - aiogram.event - INFO - Update id=991670491 is handled. Duration 741 ms by bot id=7269003774
+2025-07-20 13:22:52,787 - aiogram.event - INFO - Update id=991670492 is handled. Duration 747 ms by bot id=7269003774
+2025-07-20 13:22:54,148 - aiogram.event - INFO - Update id=991670493 is handled. Duration 673 ms by bot id=7269003774
+2025-07-20 13:22:55,555 - aiogram.event - INFO - Update id=991670494 is handled. Duration 689 ms by bot id=7269003774
+2025-07-20 13:22:56,322 - aiogram.event - INFO - Update id=991670495 is handled. Duration 629 ms by bot id=7269003774
+2025-07-20 13:22:57,039 - aiogram.event - INFO - Update id=991670496 is handled. Duration 587 ms by bot id=7269003774
+2025-07-20 13:23:00,870 - aiogram.event - INFO - Update id=991670497 is handled. Duration 2294 ms by bot id=7269003774
+2025-07-20 13:23:33,525 - aiogram.event - INFO - Update id=991670498 is handled. Duration 549 ms by bot id=7269003774
+2025-07-20 13:23:35,236 - aiogram.event - INFO - Update id=991670499 is handled. Duration 355 ms by bot id=7269003774
+2025-07-20 13:23:37,557 - aiogram.event - INFO - Update id=991670500 is handled. Duration 782 ms by bot id=7269003774
+2025-07-20 13:23:43,193 - aiogram.event - INFO - Update id=991670501 is handled. Duration 310 ms by bot id=7269003774
+2025-07-20 13:45:00,812 - __main__ - INFO - Bot ishga tushmoqda...
+2025-07-20 13:45:01,466 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-07-20 13:45:01,468 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:45:01,468 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-07-20 13:45:01,468 - __main__ - INFO - Skidka monitor avtomatik ishga tushiriladi...
+2025-07-20 13:45:01,468 - __main__ - INFO - Bot tayyor!
+2025-07-20 13:45:01,468 - aiogram.dispatcher - INFO - Start polling
+2025-07-20 13:45:01,468 - __main__ - INFO - Skidka monitoring boshlandi
+2025-07-20 13:45:01,936 - aiogram.dispatcher - INFO - Run polling for bot @RNPTOLDIRILAABOT id=7269003774 - 'Work'
+2025-07-20 13:45:20,620 - aiogram.event - INFO - Update id=991670502 is handled. Duration 204 ms by bot id=7269003774
+2025-07-20 13:45:28,350 - aiogram.event - INFO - Update id=991670503 is handled. Duration 219 ms by bot id=7269003774
+2025-08-24 22:56:10,065 - __main__ - INFO - Bot ishga tushmoqda...
+2025-08-24 22:56:10,733 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-08-24 22:56:10,742 - __main__ - INFO - Yangi foydalanuvchi qo'shildi: 6273149098
+2025-08-24 22:56:10,742 - __main__ - INFO - Admin foydalanuvchi qo'shildi: 6273149098
+2025-08-24 22:56:10,743 - __main__ - INFO - Bot tayyor!
+2025-08-24 22:56:10,743 - aiogram.dispatcher - INFO - Start polling
+2025-08-24 22:56:11,315 - aiogram.dispatcher - INFO - Run polling for bot @lalazorbot id=7323459399 - 'TaashBot'
+2025-08-24 22:56:25,896 - aiogram.event - INFO - Update id=525905419 is handled. Duration 500 ms by bot id=7323459399
+2025-08-24 22:56:28,609 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-08-24 22:56:28,826 - __main__ - ERROR - JSON saqlashda xato data\cache_data.json: [WinError 183] Cannot create a file when that file already exists: 'data\\cache_data.json' -> 'data\\cache_data.backup_1756058188.json'
+2025-08-24 22:56:28,826 - __main__ - INFO - 9 ta do'kon topildi
+2025-08-24 22:56:35,485 - aiogram.event - INFO - Update id=525905420 is handled. Duration 7926 ms by bot id=7323459399
+2025-08-24 22:56:37,986 - aiogram.event - INFO - Update id=525905421 is handled. Duration 531 ms by bot id=7323459399
+2025-08-24 22:56:41,713 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-08-24 22:56:47,255 - aiogram.event - INFO - Update id=525905422 is handled. Duration 6557 ms by bot id=7323459399
+2025-08-24 22:56:59,811 - aiogram.event - INFO - Update id=525905423 is handled. Duration 452 ms by bot id=7323459399
+2025-08-24 22:57:06,417 - aiogram.event - INFO - Update id=525905424 is handled. Duration 325 ms by bot id=7323459399
+2025-08-24 22:57:11,644 - __main__ - INFO - BILLZ API ga muvaffaqiyatli ulandi
+2025-08-24 22:57:18,473 - aiogram.event - INFO - Update id=525905425 is handled. Duration 7805 ms by bot id=7323459399
+2025-08-24 22:58:56,152 - aiogram.event - INFO - Update id=525905426 is handled. Duration 865 ms by bot id=7323459399
+2025-08-24 22:59:22,234 - aiogram.event - INFO - Update id=525905427 is handled. Duration 417 ms by bot id=7323459399
+2025-08-24 22:59:26,074 - aiogram.event - INFO - Update id=525905428 is handled. Duration 874 ms by bot id=7323459399
+2025-08-24 22:59:29,047 - aiogram.event - INFO - Update id=525905429 is handled. Duration 1033 ms by bot id=7323459399
+2025-08-24 23:00:01,539 - aiogram.event - INFO - Update id=525905430 is handled. Duration 1950 ms by bot id=7323459399
+2025-08-24 23:00:07,453 - aiogram.event - INFO - Update id=525905431 is handled. Duration 976 ms by bot id=7323459399
+2025-08-24 23:01:37,736 - aiogram.event - INFO - Update id=525905432 is handled. Duration 939 ms by bot id=7323459399
+2025-08-24 23:03:58,704 - aiogram.event - INFO - Update id=525905433 is handled. Duration 172 ms by bot id=7323459399
+2025-08-24 23:04:10,710 - aiogram.event - INFO - Update id=525905434 is handled. Duration 186 ms by bot id=7323459399

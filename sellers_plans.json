@@ -1,0 +1,177 @@
+{
+  "seller_settings": {
+      "752902ea-9a51-4d8b-84f7-af7f962f7ee9": {
+        "seller_name": "Mehribon opa Chilonzor",
+        "shop_id": "",
+        "shop_name": "Chilonzor filial",
+        "monthly_plan": 60000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "f288cc4a-60a8-4e90-94d0-440116f93ed1": {
+        "seller_name": "Dinara Xayrullaeva",
+        "shop_id": "",
+        "shop_name": "Ganga filial",
+        "monthly_plan": 150000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "0fe57e8d-3b8f-4b11-a0e9-36c4db1446cf": {
+        "seller_name": "Lobar Sadikova",
+        "shop_id": "",
+        "shop_name": "Oybek filial",
+        "monthly_plan": 170000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "a42d2291-0951-4635-8183-f57cd7a78b0d": {
+        "seller_name": "Shoxsanam Azimova",
+        "shop_id": "",
+        "shop_name": "Ganga filial",
+        "monthly_plan": 150000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "9304df39-10c4-4634-9cfc-074f4b5ca090": {
+        "seller_name": "Jasmina Oybek",
+        "shop_id": "",
+        "shop_name": "Oybek filial",
+        "monthly_plan": 210000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "713418dc-2f4f-4312-886c-7292b04ebb64": {
+        "seller_name": "Zlixa Kalbayeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 65000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "74e7046b-d69f-4b75-b983-7f7941a9b7c1": {
+        "seller_name": "Nilufar Sultonova",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 170000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "6b5b90d6-35d0-43b1-bbe4-6647b3da37d3": {
+        "seller_name": "Jaxongir Jalilov",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 210000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "b50da803-c5f6-49b6-9e50-4f9a7748475d": {
+        "seller_name": "Saida Nabiyeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 30000000,
+        "customer_price": 60000,
+        "commission_rate": 28.0,
+        "plan_bonus": 1000000
+      },
+      "8cd6f321-6723-4b5a-915e-9906df5bda3c": {
+        "seller_name": "Shaxzoda Yunusobod",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 50000000,
+        "customer_price": 60000,
+        "commission_rate": 10.0,
+        "plan_bonus": 1000000
+      },
+      "4f793e65-f5c0-4642-91fb-f048dd07d7ff": {
+        "seller_name": "Dilnoza Sultonboyeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 90000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "285fff9d-2ff0-42c7-961f-b17b6d88b486": {
+        "seller_name": "Shaxnoza Ikromova",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 80000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "3ab7083a-6081-4593-90b7-8616b67f761e": {
+        "seller_name": "Gulrux Mahamadaliyeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 150000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "a50c6b46-84cb-4d64-8571-9e5f8923c796": {
+        "seller_name": "Shaxnoza Xodjimetova",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 170000000,
+        "customer_price": 60000,
+        "commission_rate": 5.0,
+        "plan_bonus": 1000000
+      },
+      "208ffe39-fd93-440a-9210-d855ba99ef86": {
+        "seller_name": "Dildora Ortikova",
+        "shop_id": "",
+        "shop_name": "Gorkiy filial",
+        "monthly_plan": 100000000,
+        "customer_price": 60000,
+        "commission_rate": 7.0,
+        "plan_bonus": 1000000
+      },
+      "ae75e2a9-7bcc-4b48-82cb-471f38a67b0d": {
+        "seller_name": "Sunbula Buriyeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 70000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "4e370bae-794b-44fb-824d-1540a7d5c0ff": {
+        "seller_name": "Aziza Abdullaeva",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 65000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      },
+      "557047d0-54f1-4a54-ada7-d9b1de2f171a": {
+        "seller_name": "Shaxzoda Raimova",
+        "shop_id": "",
+        "shop_name": "Noma'lum filial",
+        "monthly_plan": 65000000,
+        "customer_price": 60000,
+        "commission_rate": 8.0,
+        "plan_bonus": 1000000
+      }
+  },
+  "default_settings": {
+    "default_plan": 10000000,
+    "default_customer_price": 60000,
+    "default_commission_rate": 8.0,
+    "default_plan_bonus": 1000000
+  },
+  "bonus_settings": {
+    "plan_completion_bonus": true,
+    "plan_bonus_amount": 1000000,
+    "over_plan_continues_commission": true
+  }
+}
